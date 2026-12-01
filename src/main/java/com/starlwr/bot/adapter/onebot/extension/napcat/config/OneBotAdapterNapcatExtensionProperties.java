@@ -6,13 +6,13 @@ import lombok.Getter;
 import lombok.Setter;
 
 /**
- * StarBotOneBotAdapterNapcatExtensionPlugin 配置类
+ * StarBotOneBotAdapterNapcatExtension 配置类
  */
 @Getter
 @Setter
 @StarBotComponent
 @StarBotConfiguration(prefix = "starbot.adapter.onebot.extension.napcat")
-public class OneBotAdapterNapcatExtensionPluginProperties {
+public class OneBotAdapterNapcatExtensionProperties {
     /**
      * 是否启用发送 @全体成员 次数不足时替换为群待办
      */

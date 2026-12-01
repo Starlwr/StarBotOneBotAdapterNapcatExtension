@@ -13,8 +13,8 @@
     <groupId>com.starlwr</groupId>
     <artifactId>starbot-onebot-adapter-napcat-extension</artifactId>
     <version>1.0.0.0</version>
-    <name>StarBotOneBotAdapterNapcatExtensionPlugin</name>
-    <description>OneBot Adapter Napcat Extension Plugin For StarBot</description>
+    <name>StarBotOneBotAdapterNapcatExtension</name>
+    <description>OneBot Adapter Napcat Extension For StarBot</description>
     <url>https://bot.starlwr.com</url>
 
     <developers>

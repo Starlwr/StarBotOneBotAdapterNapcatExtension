@@ -1,7 +1,7 @@
 {
   "title": "NapCat",
   "description": "为 NapCat 机器人提供扩展功能, 支持「@全体成员」次数不足时改为创建群待办",
-  "configurationClass": "com.starlwr.bot.adapter.onebot.extension.napcat.config.OneBotAdapterNapcatExtensionPluginProperties",
+  "configurationClass": "com.starlwr.bot.adapter.onebot.extension.napcat.config.OneBotAdapterNapcatExtensionProperties",
   "basePath": [
     "starbot",
     "adapter",
