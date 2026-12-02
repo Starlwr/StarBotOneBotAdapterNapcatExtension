@@ -62,7 +62,7 @@ public class BackupAtAllAspect {
             return joinPoint.proceed();
         }
 
-        log.info("NapCat 推送平台 {} @全体成员 次数不足, 将自动替换为群待办发送", sender.getName());
+        log.info("NapCat 推送平台 {} @全体成员 次数不足，将自动替换为群待办发送", sender.getName());
 
         message.setContent(message.getContent().replace("{at=all}", ""));
 
@@ -88,7 +88,7 @@ public class BackupAtAllAspect {
                 todoParams.put("message_id", previous.getId());
                 http.setGroupTodo(sender, todoParams);
             } else {
-                log.error("NapCat 推送平台 {} 顺序号为 {} 的消息为空且前后无消息可用, 无法设置群待办", sender.getName(), message.getSequence());
+                log.error("NapCat 推送平台 {} 顺序号为 {} 的消息为空且前后无消息可用，无法设置群待办", sender.getName(), message.getSequence());
             }
 
             return null;

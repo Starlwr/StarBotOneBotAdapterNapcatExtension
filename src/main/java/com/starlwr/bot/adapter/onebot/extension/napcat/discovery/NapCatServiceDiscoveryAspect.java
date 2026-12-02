@@ -44,7 +44,7 @@ public class NapCatServiceDiscoveryAspect {
         }
 
         OneBotSender sender = (OneBotSender) joinPoint.getArgs()[0];
-        log.info("发现 NapCat 服务: {}", sender.getName());
+        log.info("发现 NapCat 服务：{}", sender.getName());
         holder.registerNapcat(sender);
 
         return result;
